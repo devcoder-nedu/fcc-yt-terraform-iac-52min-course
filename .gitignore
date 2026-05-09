@@ -1,0 +1,10 @@
+# Terraform state
+infra/terraform.tfstate
+infra/terraform.tfstate.backup
+
+# Terraform vars (contains real project ID)
+infra/terraform.tfvars
+
+# Terraform internals
+infra/.terraform/
+infra/.terraform.lock.hcl
